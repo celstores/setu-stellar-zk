@@ -22,6 +22,7 @@ setu_fresh_disclosure_result.json
 .soroban
 .stellar
 site/.vercel
-.vscode
 # Agents
 .claude
+config.bat
+node_modules
